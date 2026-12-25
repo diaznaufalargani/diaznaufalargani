@@ -1,36 +1,42 @@
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.png">
-  <img alt="Diaz Naufal Argani. Data Analyst, Business Analyst, Business Intelligence" src="images/banner-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="images/cover-dark.png">
+  <img alt="Diaz Naufal Argani. Data Analyst, Business Analyst, Business Intelligence. Open to an internship from February 2027" src="images/cover-light.png">
 </picture>
+</p>
 
-I study Digital Business at Telkom University Surabaya (GPA 3.96/4.00) and finished the Harisenin Data Analyst Bootcamp with a final score of 98/100. I clean business data, check how certain a result is, and turn it into a recommendation that a team can test.
+Hello, I'm Diaz, a Digital Business student at Telkom University Surabaya. I clean business data, check how certain a result is, and turn it into a recommendation that a team can test.
 
-**Open to a 4 to 6 month internship from February 2027** as a Data Analyst, Business Analyst or BI intern, in Greater Jakarta or Surabaya.
+I'm looking for a 4 to 6 month internship as a Data Analyst, Business Analyst or BI intern from February 2027, in Greater Jakarta or Surabaya.
 
-**[Portfolio with interactive charts](https://prixanss.github.io/)** · [CV in English (PDF)](https://prixanss.github.io/berkas/cv-diaz-naufal-argani-en.pdf) · [CV in Indonesian (PDF)](https://prixanss.github.io/berkas/cv-diaz-naufal-argani-id.pdf)
+<a href="https://prixanss.github.io/"><img alt="Portfolio" height="38" src="images/button-portfolio.png"></a>
+<a href="https://prixanss.github.io/berkas/cv-diaz-naufal-argani-en.pdf"><img alt="CV in English (PDF)" height="38" src="images/button-cv.png"></a>
+<a href="https://www.linkedin.com/in/diaz-naufal-argani-9aa937455/"><img alt="LinkedIn" height="38" src="images/button-linkedin.png"></a>
+<a href="mailto:diaznaufalargani@gmail.com"><img alt="Email" height="38" src="images/button-email.png"></a>
 
-[LinkedIn](https://www.linkedin.com/in/diaz-naufal-argani-9aa937455/) · [diaznaufalargani@gmail.com](mailto:diaznaufalargani@gmail.com)
+## Projects
 
-## Selected work
+<a href="https://github.com/Prixanss/bnpl-credit-risk"><picture><source media="(prefers-color-scheme: dark)" srcset="images/featured-bnpl-dark.png"><img width="248" alt="BNPL credit risk. Default rate: 49.3% below a credit score of 550, 8.7% at 550 or above" src="images/featured-bnpl-light.png"></picture></a>
+<a href="https://github.com/Prixanss/suryahub-loyalty-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="images/featured-loyalty-dark.png"><img width="248" alt="SuryaHub loyalty. Average purchase: non-members 4.38 million rupiah, members 4.10 million rupiah. The gap may be chance" src="images/featured-loyalty-light.png"></picture></a>
+<a href="https://github.com/Prixanss/coffee-demand-forecast"><picture><source media="(prefers-color-scheme: dark)" srcset="images/featured-forecast-dark.png"><img width="248" alt="Coffee demand forecast. Average error on 2025 sales: 3-month average 8.3%, Holt-Winters 2.8%" src="images/featured-forecast-light.png"></picture></a>
 
-| Project | What I found | Tools |
-| --- | --- | --- |
-| [BNPL credit risk](https://github.com/Prixanss/bnpl-credit-risk) | Credit scores below 550 had a 49.3% default rate, against 8.7% above | Python, scikit-learn |
-| [SuryaHub loyalty](https://github.com/Prixanss/suryahub-loyalty-analysis) | Members spent 6.2% less per purchase, and the gap could be chance | SQL, SciPy, Looker Studio |
-| [Coffee demand forecast](https://github.com/Prixanss/coffee-demand-forecast) | A forecast with a 2.8% error became a monthly bean order | Python, statsmodels |
-| [Kopi NangKau sales](https://github.com/Prixanss/kopi-nangkau-sales) | Revenue grew 1.4% while units sold fell 2.6% | Python, pandas |
-| [DigiPeople HR data](https://github.com/Prixanss/digipeople-hr-data-quality) | 200 cells repaired without dropping any of 735 employees | Excel, Python |
+- **[Kopi NangKau sales](https://github.com/Prixanss/kopi-nangkau-sales)** (Python). Revenue rose 1.4% while units sold fell 2.6%, so growth came from higher prices.
+- **[DigiPeople HR data](https://github.com/Prixanss/digipeople-hr-data-quality)** (Excel, Python, team of five). I corrected 200 cells in 735 employee records without dropping a row.
+- **[HR training dashboard](https://prixanss.github.io/#karya-pelatihan)** (Power BI, Azure SQL, team of five). Nearly half of the USD 1.59 million budget went to courses that were failed or not completed.
 
-Each repository has a notebook with its output, tests, and a demo that runs without private data. My [portfolio site](https://prixanss.github.io/#karya) adds three more case studies, including a Power BI dashboard.
+My [portfolio site](https://prixanss.github.io/#karya) has all eight case studies with interactive charts, in Indonesian.
 
 ## Tools
 
-**Analysis:** Python (pandas, scikit-learn, statsmodels), SQL (BigQuery, MySQL, Azure SQL), Excel<br>
-**Dashboards:** Looker Studio, Power BI<br>
-**Statistics:** hypothesis tests, A/B test design, regression, SPSS, SmartPLS
+- **Language:** SQL, Python (pandas, scikit-learn, statsmodels)
+- **Database:** Google BigQuery, MySQL, Azure SQL
+- **Visualization:** Power BI, Looker Studio
+- **Spreadsheet:** Microsoft Excel
+- **Statistics:** hypothesis tests, A/B test design, regression, SPSS, SmartPLS
 
-## Recent results
+## Experience and achievements
 
-- Semifinalist, GIVA Innovation Challenge, December 2026 (team of two)
-- Finalist, Equity Research, Kalijaga Capital Festival 4th, May 2026 (team of two)
-- P2MW 2026 funding with the student venture Mesti Minum, where I handle the finance records
+- **Finance and Content Team Member, Mesti Minum** (2026). I recorded transactions and prepared financial summaries for a student venture funded by the national P2MW program.
+- **Data Analyst Bootcamp, Harisenin.com** (July to September 2026). Final score 98/100.
+- **Telkom University Surabaya** (2024 to 2028). GPA 3.96/4.00.
+- **Competitions in 2026.** Semifinalist at GIVA Innovation Challenge and equity research finalist at the 4th Kalijaga Capital Festival, both in a team of two.
