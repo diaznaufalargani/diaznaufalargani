@@ -22,7 +22,8 @@ I'm looking for a 4 to 6 month internship as a Data Analyst, Business Analyst or
 
 - **[Kopi NangKau sales](https://github.com/diaznaufalargani/kopi-nangkau-sales)** (Python). Revenue rose 1.4% while units sold fell 2.6%, so growth came from higher prices.
 - **[DigiPeople HR data](https://github.com/diaznaufalargani/digipeople-hr-data-quality)** (Excel, Python, team of five). I corrected 200 cells in 735 employee records without dropping a row.
-- **[HR training dashboard](https://diaznaufalargani.github.io/#karya-pelatihan)** (Power BI, Azure SQL, team of five). Nearly half of the USD 1.59 million budget went to courses that were failed or not completed.
+- **[HR training dashboard](https://github.com/diaznaufalargani/hr-training-dashboard)** (Power BI, Azure SQL, team of five). Nearly half of the USD 1.59 million budget went to courses that were failed or not completed.
+- **[Monthly sales report](https://github.com/diaznaufalargani/monthly-sales-report)** (Python, SQL, Excel, practice project). One command turns messy cashier exports into a checked Excel workbook and a one-page PDF. The data is simulated.
 
 My [portfolio site](https://diaznaufalargani.github.io/#karya) has all eight case studies with interactive charts, in Indonesian.
 
