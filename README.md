@@ -37,7 +37,7 @@ My [portfolio site](https://diaznaufalargani.github.io/en/#karya) has all eight 
 
 ## Experience and achievements
 
-- **Finance and Content Team Member, Mesti Minum** (2026). I recorded transactions and prepared financial summaries for a student venture funded by the national P2MW program.
+- **Finance & Content, Mesti Minum** (2026). I recorded transactions and prepared financial summaries for a student venture funded through P2MW 2026.
 - **Data Analyst Bootcamp, Harisenin.com** (July to September 2026). Final score 98/100.
 - **Telkom University Surabaya** (2024 to 2028). GPA 3.96/4.00.
 - **Competitions in 2026.** Semifinalist at GIVA Innovation Challenge and equity research finalist at the 4th Kalijaga Capital Festival, both in a team of two.
