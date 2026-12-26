@@ -9,7 +9,7 @@ Hello, I'm Diaz, a Digital Business student at Telkom University Surabaya. I cle
 
 I'm looking for a 4 to 6 month internship as a Data Analyst, Business Analyst or BI intern from February 2027, in Greater Jakarta or Surabaya.
 
-<a href="https://diaznaufalargani.github.io/"><img alt="Portfolio" height="38" src="images/button-portfolio.png"></a>
+<a href="https://diaznaufalargani.github.io/en/"><img alt="Portfolio" height="38" src="images/button-portfolio.png"></a>
 <a href="https://diaznaufalargani.github.io/berkas/cv-diaz-naufal-argani-en.pdf"><img alt="CV in English (PDF)" height="38" src="images/button-cv.png"></a>
 <a href="https://www.linkedin.com/in/diaz-naufal-argani-9aa937455/"><img alt="LinkedIn" height="38" src="images/button-linkedin.png"></a>
 <a href="mailto:diaznaufalargani@gmail.com"><img alt="Email" height="38" src="images/button-email.png"></a>
@@ -25,7 +25,7 @@ I'm looking for a 4 to 6 month internship as a Data Analyst, Business Analyst or
 - **[HR training dashboard](https://github.com/diaznaufalargani/hr-training-dashboard)** (Power BI, Python, rebuilt from a team-of-five lab project). Nearly half of the USD 1.59 million budget went to courses that were failed or not completed.
 - **[Monthly sales report](https://github.com/diaznaufalargani/monthly-sales-report)** (Python, SQL, Excel, practice project). One command turns messy cashier exports into a checked Excel workbook and a one-page PDF. The data is simulated.
 
-My [portfolio site](https://diaznaufalargani.github.io/#karya) has all eight case studies with interactive charts, in Indonesian.
+My [portfolio site](https://diaznaufalargani.github.io/en/#karya) has all eight case studies with interactive charts, in English and [Indonesian](https://diaznaufalargani.github.io/#karya).
 
 ## Tools
 
